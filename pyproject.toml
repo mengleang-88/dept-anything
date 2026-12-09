@@ -1,0 +1,30 @@
+[project]
+name = "dept-anything"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.115",
+    "huggingface-hub>=2.6.0",
+    "pillow>=11.0",
+    "python-multipart>=0.0.20",
+    "torch>=2.9",
+    "transformers>=5.27.0",
+    "uvicorn[standard]>=0.32",
+]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu132" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu132"
+url = "https://download.pytorch.org/whl/cu132"
+explicit = true
+
+[project.scripts]
+dept-anything = "dept_anything:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"

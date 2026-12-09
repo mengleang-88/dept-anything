@@ -1,0 +1,48 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Environment variables / secrets (e.g. HF_TOKEN)
+.env
+.env.*
+
+# Logs
+*.log
+
+# Model weights / local Hugging Face caches (downloaded automatically, don't commit)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+.cache/
+models/
+
+# Test outputs
+outputs/
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
